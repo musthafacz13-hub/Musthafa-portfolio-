@@ -11,6 +11,7 @@ interface CommandPaletteProps {
 
 const COMMAND_ITEMS = [
   { id: 'about', title: 'About Muhammed Musthafa', category: 'Section', icon: User, href: '#about' },
+  { id: 'projects', title: 'Selected Work — XOS', category: 'Section', icon: FolderGit2, href: '#projects' },
   { id: 'skills', title: 'Services & Capabilities', category: 'Section', icon: Wrench, href: '#skills' },
   { id: 'contact', title: 'Get in Touch / Contact', category: 'Section', icon: Mail, href: '#contact' },
   { id: 'cv', title: 'View CV (Google Drive)', category: 'Document', icon: FileText, href: 'https://drive.google.com/file/d/1ZCW3ssIUgUjSzqHkXIxz7MolMw2_xY5e/view?usp=drivesdk', external: true },

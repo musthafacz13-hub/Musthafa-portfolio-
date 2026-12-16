@@ -1,8 +1,9 @@
 'use client';
 
 import React, { useState } from 'react';
+import Image from 'next/image';
 import { motion, AnimatePresence } from 'motion/react';
-import { Send, CheckCircle2, Loader2 } from 'lucide-react';
+import { Send, CheckCircle2, Loader2, ArrowUpRight } from 'lucide-react';
 
 interface ToastState {
   message: string;
@@ -147,16 +148,39 @@ export function ContactSection() {
   return (
     <section id="contact" className="py-20 sm:py-28 px-6 sm:px-12 max-w-5xl mx-auto relative z-10">
       {/* Section Header */}
-      <div className="flex flex-col items-start gap-1.5 mb-10">
-        <span className="text-xs font-semibold uppercase tracking-widest text-[#0071e3]">
-          Get In Touch
-        </span>
-        <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-[#1d1d1f] dark:text-white">
-          Contact Me
-        </h2>
-        <p className="text-base text-[#515154] dark:text-[#d1d1d6] max-w-xl font-normal">
-          Have a question or want to collaborate on a design or development project? Send a message below.
-        </p>
+      <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6 mb-10">
+        <div className="flex flex-col items-start gap-1.5">
+          <span className="text-xs font-semibold uppercase tracking-widest text-[#0071e3]">
+            Get In Touch
+          </span>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-[#1d1d1f] dark:text-white">
+            Contact Me
+          </h2>
+          <p className="text-base text-[#515154] dark:text-[#d1d1d6] max-w-xl font-normal">
+            Have a question or want to collaborate on a design or development project? Send a message below.
+          </p>
+        </div>
+
+        <a
+          href="https://www.linkedin.com/in/muhammed-musthafa-416706439"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Connect with Muhammed Musthafa on LinkedIn (opens in a new tab)"
+          className="group self-start sm:self-end inline-flex items-center gap-2.5 px-4 py-2.5 rounded-2xl bg-[#f5f5f7] dark:bg-[#1c1c1e] border border-black/5 dark:border-white/10 hover:border-[#0071e3]/40 hover:bg-[#e8e8ed]/70 dark:hover:bg-[#2c2c2e] transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0071e3] focus-visible:ring-offset-2 shrink-0"
+        >
+          <Image
+            src="/logos/linkedin.svg"
+            alt="LinkedIn logo"
+            width={20}
+            height={20}
+            className="w-5 h-5 object-contain shrink-0"
+            referrerPolicy="no-referrer"
+          />
+          <span className="text-xs sm:text-sm font-medium text-[#1d1d1f] dark:text-white group-hover:text-[#0071e3] dark:group-hover:text-[#2997ff] transition-colors">
+            LinkedIn
+          </span>
+          <ArrowUpRight className="w-3.5 h-3.5 text-[#86868b] group-hover:text-[#0071e3] dark:group-hover:text-[#2997ff] transition-colors" />
+        </a>
       </div>
 
       {/* Interactive Apple-inspired Contact Form */}
